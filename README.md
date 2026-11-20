@@ -99,6 +99,8 @@ opencli adapter check github/search
 read arguments with `<command> --help -f json`. Page scope is `--session`, native
 Chrome calls need no session. Adapter authoring is grouped under `adapter init|check|test`.
 `state --diagnostics` and `network --static` replace `analyze` and `discover`.
+This changes CLI syntax and JSON output. JS adapters keep `cli({...})`,
+`func(args)` and `func(page, args)`; adapter `defaultFormat` no longer changes the CLI default.
 
 
 ## Quick Start
@@ -110,7 +112,7 @@ keeps the managed `opencli` command installed, and gives you a system tray UI
 for setup, diagnostics, updates, browser-login keepalive, and Web → Markdown.
 
 **Option A — OpenCLIApp (recommended for macOS / Windows):**
-Download the latest app from <https://opencli.info/download>, install it, then
+Download the latest app from <[https://opencli.info/download](https://opencli.info/download)>, install it, then
 open the app once and use the System page to install or repair the `opencli`
 command.
 
@@ -186,7 +188,7 @@ To remove temporary owned tabs when a workflow finishes:
 
 ```bash
 export OPENCLI_CLOSE_OWNED_TAB=1
-opencli web read --url https://example.com --stdout true
+opencli web read --url [https://example.com](https://example.com) --stdout true
 # Multi-step browser sessions stay open between calls; close explicitly at the end:
 opencli browser close --session research
 ```
@@ -199,8 +201,6 @@ remain unchanged. Use `--site-session ephemeral` for one-shot reads of adapters
 that otherwise keep a persistent site session.
 
 Cleanup uses a dedicated action, so older extensions reject it without releasing
-the lease, and requires an extension acknowledgement. If cleanup fails or the extension
-is too old, a warning reports it separately from the site action. Retry explicit
 browser cleanup, or close a remaining one-shot adapter tab manually; do not
 repeat a completed site write. Explicit `browser close` also exits
 with an error; a one-shot adapter can still return its already-completed result.
@@ -402,3 +402,4 @@ See **[TESTING.md](./TESTING.md)** for how to run and write tests.
 
 ## License
 
+[Apache-2.0](./LICENSE)
