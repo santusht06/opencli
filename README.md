@@ -1,5 +1,7 @@
 # OPEN CLI
 
+![AI Maintained](https://img.shields.io/badge/readme-AI%20maintained-blue)
+
 > **High-Performance Browser Automation CLI & Multi-Platform Control Plane**  
 > Engineered for AI Agents, Developers, and Academic Research.
 
@@ -87,7 +89,7 @@ help, version and completion retain their own formats; browser follow modes use 
 
 ```sh
 opencli list search --site github
-opencli browser open https://example.com --session research
+opencli browser open [https://example.com](https://example.com) --session research
 opencli browser network --static --session research
 opencli browser chrome describe
 opencli adapter check github/search
@@ -97,8 +99,6 @@ opencli adapter check github/search
 read arguments with `<command> --help -f json`. Page scope is `--session`, native
 Chrome calls need no session. Adapter authoring is grouped under `adapter init|check|test`.
 `state --diagnostics` and `network --static` replace `analyze` and `discover`.
-This changes CLI syntax and JSON output. JS adapters keep `cli({...})`,
-`func(args)` and `func(page, args)`; adapter `defaultFormat` no longer changes the CLI default.
 
 
 ## Quick Start
@@ -402,4 +402,3 @@ See **[TESTING.md](./TESTING.md)** for how to run and write tests.
 
 ## License
 
-[Apache-2.0](./LICENSE)
