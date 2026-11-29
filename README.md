@@ -1,7 +1,5 @@
 # OPEN CLI
 
-![AI Maintained](https://img.shields.io/badge/readme-AI%20maintained-blue)
-
 > **High-Performance Browser Automation CLI & Multi-Platform Control Plane**  
 > Engineered for AI Agents, Developers, and Academic Research.
 
@@ -79,7 +77,6 @@ OpenCLI gives you one surface for three different kinds of automation:
 - **Let AI Agents operate any website** — install the `opencli-browser` skill in your AI agent (Claude Code, Cursor, etc.), and it can navigate, click, type/fill, extract, and inspect any page through your logged-in browser via `opencli browser` primitives.
 - **Write new adapters** end-to-end with `opencli browser` + the `opencli-adapter-author` skill, which guides from first recon through field decoding, code, and `opencli adapter test`.
 
-
 ## Agent command contract
 
 Commands default to JSON: `{ "ok": true, "data": ... }`; failures return
@@ -101,7 +98,6 @@ Chrome calls need no session. Adapter authoring is grouped under `adapter init|c
 `state --diagnostics` and `network --static` replace `analyze` and `discover`.
 This changes CLI syntax and JSON output. JS adapters keep `cli({...})`,
 `func(args)` and `func(page, args)`; adapter `defaultFormat` no longer changes the CLI default.
-
 
 ## Quick Start
 
