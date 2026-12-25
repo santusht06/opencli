@@ -1,5 +1,7 @@
 # OPEN CLI
 
+![AI Maintained](https://img.shields.io/badge/readme-AI%20maintained-blue)
+
 > **High-Performance Browser Automation CLI & Multi-Platform Control Plane**  
 > Engineered for AI Agents, Developers, and Academic Research.
 
@@ -97,8 +99,6 @@ read arguments with `<command> --help -f json`. Page scope is `--session`, nativ
 Chrome calls need no session. Adapter authoring is grouped under `adapter init|check|test`.
 `state --diagnostics` and `network --static` replace `analyze` and `discover`.
 This changes CLI syntax and JSON output. JS adapters keep `cli({...})`,
-`func(args)` and `func(page, args)`; adapter `defaultFormat` no longer changes the CLI default.
-
 ## Quick Start
 
 ### 1. Install OpenCLI
