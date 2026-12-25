@@ -99,6 +99,8 @@ read arguments with `<command> --help -f json`. Page scope is `--session`, nativ
 Chrome calls need no session. Adapter authoring is grouped under `adapter init|check|test`.
 `state --diagnostics` and `network --static` replace `analyze` and `discover`.
 This changes CLI syntax and JSON output. JS adapters keep `cli({...})`,
+`func(args)` and `func(page, args)`; adapter `defaultFormat` no longer changes the CLI default.
+
 ## Quick Start
 
 ### 1. Install OpenCLI
@@ -198,8 +200,6 @@ that otherwise keep a persistent site session.
 
 Cleanup uses a dedicated action, so older extensions reject it without releasing
 the lease, and requires an extension acknowledgement. If cleanup fails or the extension
-is too old, a warning reports it separately from the site action. Retry explicit
-browser cleanup, or close a remaining one-shot adapter tab manually; do not
 repeat a completed site write. Explicit `browser close` also exits
 with an error; a one-shot adapter can still return its already-completed result.
 
